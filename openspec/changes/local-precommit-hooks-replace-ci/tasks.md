@@ -13,10 +13,10 @@
 
 ## 3. Remove cloud execution and redundancy
 
-- [ ] 3.1 Delete `.github/workflows/ci.yml` and verify no `.github/workflows` files remain and `git ls-files .github` returns nothing after commit
-- [ ] 3.2 Delete `test.bash` and verify no other file references it (`grep -r "test.bash" .` excluding `.git`)
+- [x] 3.1 Delete `.github/workflows/ci.yml` and verify no `.github/workflows` files remain and `git ls-files .github` returns nothing after commit
+- [x] 3.2 Delete `test.bash` and verify no other file references it (`grep -r "test.bash" .` excluding `.git`)
 
 ## 4. Documentation
 
-- [ ] 4.1 Add a README section documenting the local-checks setup (`uv tool install prek`, `prek install`) and the pre-commit escape hatch, then verify by following the section's commands in a fresh sense-check (commands resolve and run)
+- [x] 4.1 Add a README section documenting the local-checks setup (`uv tool install prek`, `prek install`) and the pre-commit escape hatch, then verify by following the section's commands in a fresh sense-check (commands resolve and run)
 - [ ] 4.2 Commit the whole change and verify the final commit itself passed all hooks, and confirm GitHub reports no workflow run for the pushed commit
