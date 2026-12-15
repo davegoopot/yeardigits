@@ -19,4 +19,4 @@
 ## 4. Documentation
 
 - [x] 4.1 Add a README section documenting the local-checks setup (`uv tool install prek`, `prek install`) and the pre-commit escape hatch, then verify by following the section's commands in a fresh sense-check (commands resolve and run)
-- [ ] 4.2 Commit the whole change and verify the final commit itself passed all hooks, and confirm GitHub reports no workflow run for the pushed commit
+- [x] 4.2 Commit the whole change and verify the final commit itself passed all hooks, and confirm GitHub reports no workflow run for the pushed commit
