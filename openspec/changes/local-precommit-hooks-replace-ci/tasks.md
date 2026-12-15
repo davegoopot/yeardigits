@@ -2,8 +2,8 @@
 
 ## 1. Hook configuration
 
-- [ ] 1.1 Create `.pre-commit-config.yaml` with a pytest hook (`uv run pytest`, `pass_filenames: false`) and hygiene hooks (`trailing-whitespace`, `check-added-large-files`), then verify `prek validate` (or `prek list`) parses it and lists all three hooks
-- [ ] 1.2 Run `prek install` and verify `prek list` shows the hooks installed in `.git/hooks/pre-commit`
+- [x] 1.1 Create `.pre-commit-config.yaml` with a pytest hook (`uv run pytest`, `pass_filenames: false`) and hygiene hooks (`trailing-whitespace`, `check-added-large-files`), then verify `prek validate` (or `prek list`) parses it and lists all three hooks
+- [x] 1.2 Run `prek install` and verify `prek list` shows the hooks installed in `.git/hooks/pre-commit`
 
 ## 2. Hook behavior verification
 
