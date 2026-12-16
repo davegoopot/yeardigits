@@ -7,6 +7,12 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: openspec-config-drift
+        name: openspec-config drift check
+        entry: sh -c 'command -v node >/dev/null 2>&1 || exit 0; npx --no-install openspec-config check'
+        language: system
+        pass_filenames: false
+        always_run: true
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0
     hooks:
