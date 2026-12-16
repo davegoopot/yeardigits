@@ -9,7 +9,7 @@
 
 - [x] 2.1 Make a trivial valid commit (e.g. whitespace-clean file) and verify the commit succeeds with the pytest and hygiene hooks having run
 - [x] 2.2 Stage a file with trailing whitespace, attempt a commit, and verify the commit is blocked with the file reported; fix the file and verify the commit then succeeds
-- [ ] 2.3 Temporarily break a test, attempt a commit, and verify the commit is blocked with the pytest failure output shown; revert the break and verify the commit succeeds
+- [x] 2.3 Temporarily break a test, attempt a commit, and verify the commit is blocked with the pytest failure output shown; revert the break and verify the commit succeeds
 
 ## 3. Remove cloud execution and redundancy
 
